@@ -1,5 +1,5 @@
 # Changes here will be overwritten by Copier
-_commit: v0.11.17
+_commit: v0.11.23
 _src_path: https://github.com/fohte/generic-boilerplate
 auto_merge_release_pr: false
 binary_name: ccform
@@ -7,6 +7,7 @@ db: false
 description: Terraform-style declarative manager for Claude Code settings via a Lua
     DSL
 is_public: true
+is_web_app: false
 pr_title_check: true
 project_name: ccform
 release_binary: true
